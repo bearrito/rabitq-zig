@@ -1,0 +1,25 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project-specific (non-code files)
+AppData/
+*.pdf
+distance_computation_analysis.md
+CLINE.md
+AGENTS.md
+
+# Test artifacts
+*.log
+*.tmp
